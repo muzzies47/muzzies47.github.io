@@ -13,8 +13,8 @@
   --green: #4cc38a;
   --amber: #f0a14a;
 
-  --display: "Bricolage Grotesque", system-ui, sans-serif;
-  --body: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --display: "Roboto", system-ui, sans-serif;
+  --body: "Roboto", system-ui, sans-serif;
 
   --radius: 10px;
   --max: 72rem;
