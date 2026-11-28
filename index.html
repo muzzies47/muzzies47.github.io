@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muzzie Shoaib · Software Engineering Student</title>
+  <meta name="description" content="Portfolio of Mohammed Muzammil (Muzzie) Shoaib, a third-year Software Engineering student at Ontario Tech University who builds games and websites.">
+  <meta name="theme-color" content="#0f0c22">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Pixelify+Sans:wght@500&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <header class="hero" id="top">
+    <nav class="nav" aria-label="Main">
+      <a class="nav-mark" href="#top">Muzzie.dev</a>
+      <ul>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="hello">Hi, I'm</p>
+        <h1 class="name">Muzzie Shoaib</h1>
+        <p class="intro">
+          Software Engineering student at Ontario Tech. I make games in C++,
+          Godot and Unreal, and build websites. Looking for a software
+          engineering co-op.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="#work">See my projects</a>
+          <!-- EDIT: put your resume PDF in this folder and name it resume.pdf -->
+          <a class="btn btn-ghost" href="resume.pdf">Download resume</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="sprite sprite-controller" data-sprite="controller"></div>
+        <div class="sprite sprite-coin c1" data-sprite="coin"></div>
+        <div class="sprite sprite-coin c2" data-sprite="coin"></div>
+        <div class="sprite sprite-coin c3" data-sprite="coin"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about" aria-labelledby="about-h">
+      <div class="section-head">
+        <h2 id="about-h">About</h2>
+        <div class="sprite sprite-sm reveal" data-sprite="heart" aria-hidden="true"></div>
+      </div>
+      <div class="about-body">
+        <p>
+          I'm a third-year Software Engineering (Co-op, Honours) student from
+          Scarborough. I got into programming by making games I wanted to play:
+          prototypes in Godot and Unreal, models in Blender, and now a game
+          written from scratch in C++ so I understand what engines do under the hood.
+        </p>
+        <p>
+          I also build websites for people around me, and I edit video. Before
+          tech I worked in a warehouse, ran community events and led a youth
+          council, so I'm used to working on a team and hitting deadlines.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-h">
+      <div class="section-head">
+        <h2 id="work-h">Projects</h2>
+        <div class="sprite sprite-md reveal" data-sprite="sword" aria-hidden="true"></div>
+      </div>
+
+      <!-- EDIT: replace each href="#" with your live demo or GitHub repo link.
+           Delete any link you don't have yet. -->
+      <ul class="projects">
+        <li class="project project-feature">
+          <p class="status status-wip">In progress</p>
+          <!-- EDIT: give your game its name and say what the player does -->
+          <h3>C++ game</h3>
+          <p>
+            A game I'm writing from scratch in C++. I'm building the game loop,
+            input handling and rendering myself instead of using an engine,
+            to learn how they actually work.
+          </p>
+          <ul class="tags" aria-label="Built with">
+            <li>C++</li><li>Game loop</li><li>Rendering</li>
+          </ul>
+          <p class="links"><a href="#">Code on GitHub</a></p>
+        </li>
+
+        <li class="project">
+          <p class="status status-done">Client pitch</p>
+          <h3>Pizzza Giant website</h3>
+          <p>
+            A website demo for a pizza restaurant in Scarborough, built to show
+            its owners. Menu, hours and location, laid out to work on phones.
+          </p>
+          <ul class="tags" aria-label="Built with">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <p class="links"><a href="#">Live demo</a><a href="#">Code</a></p>
+        </li>
+
+        <li class="project">
+          <p class="status status-done">Team project</p>
+          <h3>StudyFlow</h3>
+          <p>
+            A task planner for students. I owned the dashboard and the shared
+            responsive design the rest of the team built on.
+          </p>
+          <ul class="tags" aria-label="Built with">
+            <li>PHP</li><li>HTML</li><li>CSS</li>
+          </ul>
+          <p class="links"><a href="#">Code on GitHub</a></p>
+        </li>
+
+        <li class="project">
+          <p class="status status-done">Course project</p>
+          <h3>Economics website</h3>
+          <!-- EDIT: say which economics topic the site explains -->
+          <p>
+            An interactive site that explains economics concepts, using
+            JavaScript to make them easier to explore.
+          </p>
+          <ul class="tags" aria-label="Built with">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <p class="links"><a href="#">Live demo</a></p>
+        </li>
+
+        <li class="project">
+          <p class="status status-wip">Ongoing</p>
+          <h3>Engine experiments</h3>
+          <!-- EDIT: list real prototypes here, or delete this card -->
+          <p>
+            Prototypes and 3D assets made in Godot, Unreal Engine and Blender,
+            plus video edits made with Adobe tools.
+          </p>
+          <ul class="tags" aria-label="Built with">
+            <li>Godot</li><li>Unreal</li><li>Blender</li>
+          </ul>
+          <p class="links"><a href="#">Watch clips</a></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-h">
+      <div class="section-head">
+        <h2 id="skills-h">Skills</h2>
+        <div class="sprite sprite-md reveal" data-sprite="chest" aria-hidden="true"></div>
+      </div>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>C++, Python, JavaScript, Java, PHP</dd></div>
+        <div><dt>Game engines</dt><dd>Godot, Unreal Engine</dd></div>
+        <div><dt>Web</dt><dd>HTML, CSS, JavaScript, responsive design</dd></div>
+        <div><dt>3D and video</dt><dd>Blender, Adobe Creative Suite</dd></div>
+      </dl>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="exp-h">
+      <div class="section-head">
+        <h2 id="exp-h">Experience</h2>
+        <div class="sprite sprite-sm reveal" data-sprite="potion" aria-hidden="true"></div>
+      </div>
+      <!-- EDIT: replace "Add dates" with real dates, newest first -->
+      <ol class="timeline">
+        <li>
+          <h3>Intern, Office of MPP Raymond Cho</h3>
+          <p class="when">Add dates</p>
+          <p>Staffed community events, handled email, and helped prepare events from planning to setup.</p>
+        </li>
+        <li>
+          <h3>Vice President, SNYAC youth advisory council</h3>
+          <p class="when">Add dates</p>
+          <p>Helped lead the council, ran meetings and coordinated members on community projects.</p>
+        </li>
+        <li>
+          <h3>Canvassing and campaign logistics</h3>
+          <p class="when">Add dates</p>
+          <p>Coordinated volunteers and logistics and canvassed door to door.</p>
+        </li>
+        <li>
+          <h3>Warehouse and office work, nonprofit</h3>
+          <p class="when">Add dates</p>
+          <p>Handled inventory and office tasks for a community nonprofit.</p>
+        </li>
+      </ol>
+
+      <div class="edu">
+        <h3>Ontario Tech University</h3>
+        <p>Bachelor of Engineering, Software Engineering (Co-op, Honours), third year</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-h">
+      <div class="sprite sprite-md reveal contact-sprite" data-sprite="slime" aria-hidden="true"></div>
+      <h2 id="contact-h">Need another player on your team?</h2>
+      <p>I'm looking for a software engineering or game development co-op. Email is the fastest way to reach me.</p>
+      <!-- EDIT: put your real email and profile links here -->
+      <p class="btn-row contact-links">
+        <a class="btn btn-gold" href="mailto:you@example.com">Email me</a>
+        <a class="btn btn-ghost" href="https://github.com/YOUR-USERNAME">GitHub</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made by Muzzie Shoaib with HTML, CSS and JavaScript. Pixel art drawn in code.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
