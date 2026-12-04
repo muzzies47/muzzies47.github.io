@@ -31,3 +31,26 @@
     if (s) el.innerHTML = toSVG(s);
   });
 })();
+
+// Grid background that lights up around the cursor (eases toward the pointer).
+(() => {
+  const grid = document.querySelector(".grid-bg");
+  if (!grid || !matchMedia("(pointer: fine)").matches) return;
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let tx = innerWidth / 2, ty = innerHeight / 3, x = tx, y = ty, raf = 0;
+
+  const tick = () => {
+    x += (tx - x) * (still ? 1 : 0.18);
+    y += (ty - y) * (still ? 1 : 0.18);
+    grid.style.setProperty("--mx", x + "px");
+    grid.style.setProperty("--my", y + "px");
+    raf = Math.abs(tx - x) + Math.abs(ty - y) > 0.5 ? requestAnimationFrame(tick) : 0;
+  };
+
+  addEventListener("pointermove", (e) => {
+    tx = e.clientX; ty = e.clientY;
+    grid.style.setProperty("--glow", 1);
+    if (!raf) raf = requestAnimationFrame(tick);
+  }, { passive: true });
+  document.addEventListener("pointerleave", () => grid.style.setProperty("--glow", 0));
+})();
